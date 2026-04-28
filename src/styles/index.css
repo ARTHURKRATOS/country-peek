@@ -124,3 +124,41 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+/* HEADER */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Title */
+header h1 {
+  margin: 0 0 10px;
+  color: var(--text-h);
+}
+
+/* Nav */
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+/* Links */
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+/* Hover effect */
+nav a:hover {
+  color: var(--accent);
+  background: var(--accent-bg);
+}

@@ -1,13 +1,17 @@
 function SearchBar({ query, onQueryChange }) {
   return (
-    <div className="search-bar">
+    <div style={{ padding: "1rem", textAlign: "center" }}>
       <input
         type="text"
-        className="search-bar__input"
+        placeholder="Search for a country..."
         value={query}
         onChange={(e) => onQueryChange(e.target.value)}
-        placeholder="Search for a country..."
-        aria-label="Search for a country"
+        style={{
+          padding: "10px",
+          width: "300px",
+          borderRadius: "5px",
+          border: "1px solid #ccc",
+        }}
       />
     </div>
   );
