@@ -1,4 +1,5 @@
 import { useTheme } from "../context/ThemeContext";
+import { Link } from "react-router-dom";
 
 function Header() {
   const { theme, toggleTheme } = useTheme();
@@ -8,7 +9,16 @@ function Header() {
       <h1>CountryPeek</h1>
 
       <div className="header__nav">
-        <button className="theme-toggle" onClick={toggleTheme}>
+        <Link to="/favourites" className="nav-link">
+          Favourites ❤️
+        </Link>
+
+        {/* Theme Toggle */}
+        <button
+          className="theme-toggle"
+          onClick={toggleTheme}
+          aria-label={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
+        >
           {theme === "light" ? "Dark Mode" : "Light Mode"}
         </button>
       </div>
